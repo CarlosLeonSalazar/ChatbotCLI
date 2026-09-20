@@ -1,7 +1,7 @@
 """Pantalla principal de conversación, conectada al ModernChatbot real
 obtenido a través de ChatbotManager (ver app.py).
 
-Actualización: 2024-06-05
+Actualización: 2026-09-10
 Sustituye Input por TextArea en chat_screen.py.
 
 Como Enter siempre añade línea nueva en TextArea (comportamiento por

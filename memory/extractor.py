@@ -3,7 +3,7 @@ from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
 
 # Módulo config
-from config.config import DEFAULT_IA_MODEL
+from config.config import MEMORY_EXTRACTION_MODEL
 
 # Model
 from .models import ExtractedMemory
@@ -14,7 +14,7 @@ class MemoryExtractor:
     """Clase para inicializar el sistema de extracción de memoria transversal"""
 
     def __init__(self):
-        self.llm = ChatOpenAI(model=DEFAULT_IA_MODEL, temperature=0)
+        self.llm = ChatOpenAI(model=MEMORY_EXTRACTION_MODEL, temperature=0)
 
         self._init_extraction_system()
 

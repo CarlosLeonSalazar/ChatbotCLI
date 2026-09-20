@@ -13,27 +13,11 @@ Una aplicación de chatbot interactivo con interfaz de línea de comandos (TUI) 
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPO>
+git clone <URL_DEL_REPO> chat
 cd chat
 ```
 
-### 2. Crear entorno virtual (opcional pero recomendado)
-
-```bash
-python -m venv .venv
-```
-
-**En Windows:**
-```bash
-.venv\Scripts\activate
-```
-
-**En macOS/Linux:**
-```bash
-source .venv/bin/activate
-```
-
-### 3. Instalar dependencias con uv (RECOMENDADO)
+### 2. Instalar dependencias con uv (RECOMENDADO)
 
 ```bash
 uv sync
@@ -45,25 +29,28 @@ uv sync
 pip install -e .
 ```
 
+### 3. Instalar punto de acceso para terminal
+
+```bash
+uv tool install --editable .
+```
+
 ### 4. Configurar API Key de OpenAI
-
-Crea un archivo `.env` en la raíz del proyecto:
-
-```
-OPENAI_API_KEY=tu_api_key_aqui
-```
-
-O configúralo como variable de entorno:
 
 ```bash
 export OPENAI_API_KEY=tu_api_key_aqui
 ```
 
+Actualmente está configurado con:
+
+- `gpt-5-nano` (para extracción de memoria transversal)
+- `gpt-5.6-luna`
+
 ## 📱 Uso
 
 ### Ejecutar la aplicación CLI
 
-Tras instalar correctamente el proyecto con `uv sync`, puedes ejecutar desde cualquier ubicación del sistema en cualquier terminal (PowerShell, cmd, Git Bash, bash, etc.):
+Tras instalar correctamente el proyecto con `uv sync`, y luego `uv tool install --editable .` puedes ejecutar desde cualquier ubicación del sistema en cualquier terminal (PowerShell, cmd, Git Bash, bash, etc.):
 
 ```bash
 chatbotcli
@@ -238,7 +225,7 @@ La configuración se centraliza en `config/config.py`. Puedes customizar:
 - Ruta de base de datos ChromaDB
 - Ruta de checkpoints SQLite
 - Parámetros del modelo (temperatura, max_tokens, etc.)
-- Claves de API
+- Modelos de OpenAI (gpt-5nano, gpt-5.6-luna)
 
 ## 📝 Notas de desarrollo
 
@@ -293,8 +280,6 @@ Asegúrate de que:
 ## 👨‍💻 Autor
 
 Carlos León Salazar
-
-APP creada a partir de Curso de LangChain - LangGraph de Santiago Hernández
 
 ---
 

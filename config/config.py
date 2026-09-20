@@ -10,7 +10,8 @@ for _dir in (DATA_DIR, USERS_DIR):
     _dir.mkdir(parents=True, exist_ok=True)
 
 # Configuración del modelo
-DEFAULT_IA_MODEL = 'gpt-4o-mini'
+DEFAULT_IA_MODEL = 'gpt-5.6-luna'
+MEMORY_EXTRACTION_MODEL = 'gpt-5-nano'
 DEFAULT_TEMPERATURE = 0.3
 EMBEDDING_MODEL = 'text-embedding-3-large'
 
