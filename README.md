@@ -6,7 +6,7 @@ Una aplicación de chatbot interactivo con interfaz de línea de comandos (TUI) 
 
 - **Python 3.13** (exactamente, versiones superiores pueden causar problemas con LangChain y LangGraph)
 - **uv** (gestor de paquetes recomendado)
-- **API Key de OpenAI** (para usar GPT-4o-mini)
+- **API Key de OpenAI** 
 
 ## 🚀 Instalación
 
@@ -43,7 +43,6 @@ export OPENAI_API_KEY=tu_api_key_aqui
 
 Actualmente está configurado con:
 
-- `gpt-5-nano` (para extracción de memoria transversal)
 - `gpt-5.6-luna`
 
 ## 📱 Uso
