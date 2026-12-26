@@ -14,7 +14,7 @@ from ui.screens.login_screen import LoginScreen
 
 class ChatApp(App):
     TITLE = "ChatbotCli"
-    SUB_TITLE = "LangChain/LangGraph - OpenAI (gpt-4o-mini)"
+    SUB_TITLE = "LangChain/LangGraph - OpenAI (gpt-5.6-luna)"
     CSS_PATH = "app.tcss"
 
     # user_id y chatbot se rellenan en LoginScreen tras el login,

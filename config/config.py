@@ -11,7 +11,7 @@ for _dir in (DATA_DIR, USERS_DIR):
 
 # Configuración del modelo
 DEFAULT_IA_MODEL = 'gpt-5.6-luna'
-MEMORY_EXTRACTION_MODEL = 'gpt-5-nano'
+MEMORY_EXTRACTION_MODEL = 'gpt-5.6-luna'
 DEFAULT_TEMPERATURE = 0.3
 EMBEDDING_MODEL = 'text-embedding-3-large'
 
